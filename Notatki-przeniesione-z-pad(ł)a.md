@@ -140,6 +140,8 @@ potrzeby serwerowe, bądź ludzkie do zaspokojenia dla celu realizacji projektu
 - jak liczyć głosy, żeby wyłapać oszustwa w komisji
 - jak informować głosujących o sposobie głosowania, żeby było mniej nieważnych głosów
 
+Tu nie ma co odkrywać ameryki... http://www.ted.com/talks/david_bismark_e_voting_without_fraud
+
 ## Edytorzy (nick, email):
 
 - paszczak000, kamil@thecamels.org
@@ -155,3 +157,4 @@ potrzeby serwerowe, bądź ludzkie do zaspokojenia dla celu realizacji projektu
 - Jazon, marek@zibrow.pl
 - Maciej Kamiński, maciej.a.kaminski@gmail.com
 - rysiek, rysiek@hackerspace.pl
+- pbz, u.pawelz@gmail.com
