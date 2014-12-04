@@ -1,10 +1,6 @@
 # Wymagania
 ## Prawo
-### Ustawy
-[TBD: Kto przerzuci linki z dyskusji?]
-### Rozporządzenia
-[TBD: j.w.]
-## Przetargi
+Osobna strona: [Akty prawne](Zbiór-odnośników-do-aktów-prawnych-dotyczących-wyborów-w-RP).
 ### Przetarg pierwszy (sierpień '14)
 Wygrany przez Nabino, sprawca całego zamieszania.  
 [Strona przetargu](http://pkw.gov.pl/zamowienia-publiczne/zaprojektowanie-i-wykonanie-modulow-do-wyborow-samorzadowych-2014r-wraz-z-administrowaniem-i-utrzymaniem.html)  
