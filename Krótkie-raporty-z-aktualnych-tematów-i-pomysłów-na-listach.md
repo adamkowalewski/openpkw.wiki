@@ -29,4 +29,4 @@ Na razie mamy tylko sugestie:
 3. __[OpenProject](https://www.openproject.org/)__ ([jest demo dla OpenPKW](https://openpkw.openproject-demo.org/login) do 3 Stycznia 2015) mało znane
 [Uzupełnić, jak ktoś widział inne propozycje na listach/issues]
 4. __CloudForge__
-5. __Trello__ (https://trello.com) Bardzo (bardzo) wygodna tablica kanbanowa, ale mam wątpliwości czy w dużym projekcie będzie się tam można połapać. Dla małej podgrupy zadaniowej w sam raz.
+5. __[Trello](https://trello.com)__ Bardzo (bardzo) wygodna tablica Kanbanowa, ale mam wątpliwości czy w dużym projekcie będzie się tam można połapać. Dla małej podgrupy zadaniowej w sam raz.
