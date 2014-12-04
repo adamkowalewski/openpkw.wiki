@@ -6,12 +6,12 @@
 [TBD: j.w.]
 ## Przetargi
 ### Przetarg pierwszy (sierpień '14)
-Wygrany przez Nabino, sprawca całego zamieszania.
-[Strona przetargu](http://pkw.gov.pl/zamowienia-publiczne/zaprojektowanie-i-wykonanie-modulow-do-wyborow-samorzadowych-2014r-wraz-z-administrowaniem-i-utrzymaniem.html)
+Wygrany przez Nabino, sprawca całego zamieszania.  
+[Strona przetargu](http://pkw.gov.pl/zamowienia-publiczne/zaprojektowanie-i-wykonanie-modulow-do-wyborow-samorzadowych-2014r-wraz-z-administrowaniem-i-utrzymaniem.html)  
 [SIWZ](http://pkw.gov.pl/g2/oryginal/2014_07/9ae764867cba523526ec929756bc8987.doc)
 ### Przetarg drugi (listopad '14)
-Póki co unieważniony, ale można go potraktować jako źródło wiedzy o tym, co w najbliżej przyszłości zamierza zamawiać PKW/KBW.
-[Link](http://pkw.gov.pl/zamowienia-publiczne/rozbudowa-i-wykonanie-modulow-do-wyborow-samorzadowych-w-toku-kadencji-i-referendow-lokalnych-wraz-administrowaniem-i-utrzymaniem.html)
+Póki co unieważniony, ale można go potraktować jako źródło wiedzy o tym, co w najbliżej przyszłości zamierza zamawiać PKW/KBW.  
+[Link](http://pkw.gov.pl/zamowienia-publiczne/rozbudowa-i-wykonanie-modulow-do-wyborow-samorzadowych-w-toku-kadencji-i-referendow-lokalnych-wraz-administrowaniem-i-utrzymaniem.html)  
 Zamawiany jest tam m.in. moduł Kalkulatora do obsługi wyborów uzupełniających. Wybory uzupełniające do senatu muszą odbyć się do końca stycznia 2015 z powodu złożenia mandatu przez senator Bieńkowską.
 
 ## Protokoły
