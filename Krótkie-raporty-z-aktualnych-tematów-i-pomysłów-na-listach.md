@@ -26,3 +26,4 @@ Na razie mamy tylko sugestie:
 [Uzupełnić, jak ktoś widział inne propozycje na listach/issues]
 4. __CloudForge__
 5. __[Trello](https://trello.com)__ Bardzo (bardzo) wygodna tablica Kanbanowa, ale mam wątpliwości czy w dużym projekcie będzie się tam można połapać. Dla małej podgrupy zadaniowej w sam raz.
+6. __wiki__ Gdzieś trzeba trzymać wiedzę, tak by można było sensownie ją przeglądać, lista dyskusyjna nadaje się świetnie do dyskusji. Wiki jest 1. łatwa w edycji, 2. zachowuje historię 3. ma możliwość linkowania
