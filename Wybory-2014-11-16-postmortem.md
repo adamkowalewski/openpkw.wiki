@@ -33,9 +33,9 @@ Próba odtworzenia chronologii wydarzeń oraz problemów technicznych wynikłych
 
 ## Co poszło dobrze
 
-* był przygotowany backup całego systemu w osobnej lokalizacji (?), nie został użyty
+* obie lokalizacje były jednocześnie wykorzystywane celem rozbicia obciążeń, replikacja bazy danych pozwoliłaby na prawie natychmiastowe przepięcie serwerów aplikacyjnych na zapasowy serwer bazodanowy w przypadku awarii centrum podstawowego
 
 ## Proponowane rozwiązania problemów w przyszłym systemie
 
 * środowisko wirtualne umożliwia osiągnięcie homogeniczności środowiska, brak problemu zatkania się jednego node bo jest gorszy niż inne
-* przetestować działanie PGPOOLa czy PGBouncera 
+* przetestować działanie PGPOOLa czy PGBouncera (rozwiązania te są tylko dla bazy PostgreSQL)
