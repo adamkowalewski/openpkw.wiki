@@ -14,4 +14,5 @@ Projekt jest w pełni obywatelski, wspierają go specjaliści w każdej dziedzin
 
 Strona informacyjna: http://openpkw.pl/  
 Lista dyskusyjna: http://openpkw.pl/mailman/listinfo/lista  
-Grupa na FB https://www.facebook.com/groups/1507165176234887/  
+Grupa na FB https://www.facebook.com/groups/1507165176234887/
+Organizacja na Trello: https://trello.com/openpkw
