@@ -1,0 +1,19 @@
+To nie jest jeszcze oficjalna lista standardów obowiązujących w projekcie, racze zbiór materiałów do zapoznania się przed opracowaniem wersji dla OpenPKW:
+
+### Python
+Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
+
+### Ruby
+* [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
+* [The Unofficial Ruby Usage Guide](http://www.caliban.org/ruby/rubyguide.shtml)
+* [Lumiosty Ruby Style Guide](https://github.com/lumoslabs/rails-style-guide)
+* [RSpec Style Guide](http://rubyspec.org/style_guide/)
+
+### C
+* [Kernighan and Ritchie's formatting and indentation style](https://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Kernighan_and_Ritchie%27s_formatting_and_indentation_style)
+ * Tu jakby pełniejszy: [Notes on Coding Style for C Programming](http://www.cas.mcmaster.ca/~carette/SE3M04/2004/slides/CCodingStyle.html)
+* [GNU C coding standard](https://www.gnu.org/prep/standards/html_node/Writing-C.html)
+ * Jednostronny: [GNU Coding Standards](https://www.gnu.org/prep/standards/standards.html)
+ * Inny wariant: [GCC Coding Conventions](https://gcc.gnu.org/codingconventions.html)
+* [Linux kernel coding style](https://www.kernel.org/doc/Documentation/CodingStyle)
+ * Ten właściwie powinien być zaraz za K&R.
