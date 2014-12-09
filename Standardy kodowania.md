@@ -17,3 +17,7 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
  * Inny wariant: [GCC Coding Conventions](https://gcc.gnu.org/codingconventions.html)
 * [Linux kernel coding style](https://www.kernel.org/doc/Documentation/CodingStyle)
  * Ten właściwie powinien być zaraz za K&R.
+
+### .NET
+* [C# Coding Conventions](http://msdn.microsoft.com/en-us/library/ff926074.aspx) 
+* [StyleCop rules](http://www.stylecop.com/docs/StyleCop%20Rules.html)
