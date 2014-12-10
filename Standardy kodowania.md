@@ -27,3 +27,6 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
 
 ### Javascript
 * [JSLint] (http://www.jslint.com/lint.html) i ich [standardy] (http://javascript.crockford.com/code.html)
+
+### Objective-C & Cocoa
+* [Coding Guidelines for Cocoa] (https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
