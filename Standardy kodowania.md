@@ -9,6 +9,9 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
 * [Lumiosty Ruby Style Guide](https://github.com/lumoslabs/rails-style-guide)
 * [RSpec Style Guide](http://rubyspec.org/style_guide/)
 
+### Ruby on Rails
+* [Coding Conventions] (http://guides.rubyonrails.org/contributing_to_ruby_on_rails.html#follow-the-coding-conventions)
+
 ### C
 * [Kernighan and Ritchie's formatting and indentation style](https://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Kernighan_and_Ritchie%27s_formatting_and_indentation_style)
  * Tu jakby pełniejszy: [Notes on Coding Style for C Programming](http://www.cas.mcmaster.ca/~carette/SE3M04/2004/slides/CCodingStyle.html)
