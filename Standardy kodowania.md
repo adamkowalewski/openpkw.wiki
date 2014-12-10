@@ -36,3 +36,6 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
 
 ### Java
 * [Android Code Style Guidelines] (https://source.android.com/source/code-style.html)
+
+### ActionScript / Flex
+* [Flex SDK Coding Conventions] (http://sourceforge.net/adobe/flexsdk/wiki/Coding%20Conventions/)
