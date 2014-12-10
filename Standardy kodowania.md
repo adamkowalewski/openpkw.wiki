@@ -21,3 +21,6 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
 ### .NET
 * [C# Coding Conventions](http://msdn.microsoft.com/en-us/library/ff926074.aspx) 
 * [StyleCop rules](http://www.stylecop.com/docs/StyleCop%20Rules.html)
+
+### PHP
+* [Zend Framework Coding Standard] (http://framework.zend.com/manual/1.12/en/coding-standard.html) - nie do końca aktualny (brak namespaces)
