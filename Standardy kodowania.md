@@ -26,4 +26,4 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
 * [Zend Framework Coding Standard] (http://framework.zend.com/manual/1.12/en/coding-standard.html) - nie do końca aktualny (brak namespaces)
 
 ### Javascript
-* [JSLint] (http://www.jslint.com/lint.html) [standards] (http://javascript.crockford.com/code.html)
+* [JSLint] (http://www.jslint.com/lint.html) i ich [standardy] (http://javascript.crockford.com/code.html)
