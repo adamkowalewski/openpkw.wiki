@@ -16,7 +16,12 @@ Dyskusja o protokołach:
 # Organizacja pracy
 [TBD]
 ## Podział pracy
-Aktualnie: Prawo, PR, Analiza. Kodowania brak, bo nie ma czego.
+### Prawo
+http://openpkw.pl/pipermail/openpkw-prawo/2014-December/000003.html
+### PR
+### Analiza
+### Kodowania
+Aktualnie brak, bo nie ma czego.
 ## Narzędzia
 Na razie mamy tylko sugestie:
 
