@@ -1,0 +1,73 @@
+# Struktura komisji wyborczych
+
+1. Referendum ogólnopolskie - 2003
+  * Obwodowa Komisja Wyborcza (Polska) - 24.985
+  * Obwodowa Komisja Wyborcza (zagranica) - 166 stałe + 14 statki
+  * (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie armatorów)
+  * **RAZEM OKW - 25.165**
+
+
+1. Wybory prezydenckie - 2010
+  * Okręgowa Komisja Wyborcza - ustala PKW - 47
+  * Obwodowa Komisja Wyborcza (Polska) - powszechnych 24.145, odrębnych 1.360
+  * Obwodowa Komisja Wyborcza (zagranica) - 263 stałych + 5 statków
+  * (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie armatorów)
+  * **RAZEM OKW w 2010 - 25.773**
+
+1. Wybory do Sejmu - 2011
+  * Okręgowa Komisja Wyborcza - 41
+  * Obwodowa Komisja Wyborcza (Polska) - powszechnych 24.217, odrębnych 1.505
+  * Obwodowa Komisja Wyborcza (zagranica) - 268 stałe + 3 statki
+  * (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie armatorów)
+  * **RAZEM OKW 25.993**
+
+1. Wybory do Senatu - 2011
+  * Okręgowa Komisja Wyborcza - 41 (obejmuje po kilka okręgów senackich łącznie 100 okręgów jednomandatowych)
+  * Obwodowa Komisja Wyborcza (Polska) - powszechnych 24.217, odrębnych 1.505
+  * Obwodowa Komisja Wyborcza (zagranica) - 268 stałe + 3 statki
+  * (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie armatorów)
+  * **RAZEM OKW 25.993**
+
+1. Wybory do Europarlamentu - 2014
+  * Okręgowa Komisja Wyborcza - 13
+  * Obwodowa Komisja Wyborcza (Polska) - powszechnych 25.909, odrębnych 1576
+  * Obwodowa Komisja Wyborcza (zagranica) - 174 stałe + 5 statków
+  * (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie armatorów)
+  * **RAZEM OKW w 2010 - 27.664**
+
+1. Wybory samorządowe - 2014
+  * Terytorialna Komisja Wyborcza - 2.825
+    * Okręgi wyborcze (gmina) - 2.412
+
+      *sporządza jeden protokół zbiorczy*
+
+    * Okręgi wyborcze (wójt/burmistrz/prezydent) - 2.477 (1.565/806/106)
+
+      *sporządza jeden protokół zbiorczy*
+
+    * Okręgi wyborcze (powiat) - 314 + 65 (miasto na prawach powiatu)
+
+      *sporządza 1 protokół zbiorczy do Rady Powiatu*
+      *sporządza 1 protokół zbiorczy do Sejmiku Wojewódzkiego*
+
+    * Okręgi wyborcze (województwo) - 16
+
+      *sporządza 1 protokół*
+
+    * Okręgi wyborcze (Warszawa) - 18
+
+  * Obwodowa Komisja Wyborcza (Polska) - 25.953 powszechne, 1.482 odrębne
+    - *sporządza co najmniej 1 protokół do Rady Gminy/Miasta*
+    - *sporządza 1 protokół wójt/burmistrz/prezydent*
+    - *sporządza 1 protokół Rady Powiatu*
+    - *sporządza 1 protokół Sejmik Wojewódzki*
+    - **RAZEM OKW w 2014 - 27.435**
+    - **RAZEM członków wszystkich komisji wyborczych - 274.401**
+    - **RAZEM rodzajów kart do głosowania w Polsce - 39.638**
+    - **RAZEM radnych w Polsce - 46.790**
+    - w okręgach jednomandatowych - 37.842
+    - w okręgach wielomandatowych - 8.948
+        - miasto na prawach powiatu - 1.694
+        - powiat - 6.276
+        - sejmik województw - 555
+        - Warszawa - 423 
