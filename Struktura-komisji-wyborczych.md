@@ -31,3 +31,8 @@ Kandydatami mogą być tylko osoby ujęte w stałym rejestrze wyborców danej gm
 Pełnomocnik wyborczy lub upoważniona przez niego osoba może zgłosić tylko po jednym kandydacie do każdej obwodowej komisji wyborczej na obszarze okręgu wyborczego, w którym została zarejestrowana zgłoszona przez niego lista kandydatów na posłów, posłów do Parlamentu Europejskiego, radnych lub zarejestrowany został kandydat na Prezydenta Rzeczypospolitej, senatora lub wójta. Zgłoszenia w wyborach do Sejmu i do Senatu, w wyborach Prezydenta Rzeczypospolitej oraz w wyborach do Parlamentu Europejskiego w Rzeczypospolitej Polskiej dokonuje się najpóźniej w 23 dniu przed dniem wyborów. Zgłoszenia w wyborach do organów stanowiących jednostek samorządu terytorialnego oraz w wyborach wójtów dokonuje się najpóźniej w 30 dniu przed dniem wyborów.
 W przypadku zgłoszenia do składu obwodowej komisji wyborczej liczby kandydatów przekraczającej dopuszczalny skład komisji, skład komisji ustala się w drodze publicznego losowania przeprowadzonego przez wójta.
 Jeżeli liczba kandydatów zgłoszonych jest mniejsza od dopuszczalnego minimalnego składu liczbowego komisji, uzupełnienia jej składu (do składu minimalnego) dokonuje wójt spośród osób ujętych w stałym rejestrze wyborców tej gminy.
+
+
+WARSZAWA wymaga osobnego omówienia - inna ustawa reguluje wybory w mieście
+18 Dzielnicowych Komisji Wyborczych
+ponad 1000 OKW (?)
