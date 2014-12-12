@@ -7,9 +7,8 @@ Wszystkie dane na podstawie oficjalnych danych PKW.
 | Obwodowa Komisja Wyborcza (Polska)          | 24.985 |
 | Obwodowa Komisja Wyborcza (zagranica stałe) | 166    |
 | Obwodowa Komisja Wyborcza (statki)          | 14     |
-| *Razem OKW*                                 | 25.773 |
-(pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
-armatorów)
+| *Razem OKW*                                 | 25.165 |
+
 
 
 ## Wybory prezydenckie - 2010
