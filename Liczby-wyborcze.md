@@ -65,9 +65,9 @@ Wszystkie dane na podstawie oficjalnych danych PKW.
 * Terytorialna Komisja Wyborcza - 2.825
 
 * Okręgi wyborcze (gmina) - 2.412
- * sporządza jeden protokół zbiorczy
+ * sporządza jeden protokół zbiorczy do Rady Gminy/Miasta
 * Okręgi wyborcze (wójt/burmistrz/prezydent) - 2.477 (1.565/806/106)
- * sporządza jeden protokół zbiorczy
+ * sporządza jeden protokół zbiorczy z wyborów wójt/burmistrz/prezydent
 * Okręgi wyborcze (powiat) - 314 + 65 (miasto na prawach powiatu)
  * sporządza 1 protokół zbiorczy do Rady Powiatu
  * sporządza 1 protokół zbiorczy do Sejmiku Wojewódzkiego
