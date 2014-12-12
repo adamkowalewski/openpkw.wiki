@@ -14,53 +14,53 @@ armatorów)
 
 ## Wybory prezydenckie - 2010
 
-| Komisja                                     |              Liczba |
-|---------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)      |                  47 |
-| Obwodowa Komisja Wyborcza (Polska)          | powszechnych 24.145 |
-| Obwodowa Komisja Wyborcza (Polska)          |     odrębnych 1.360 |
-| Obwodowa Komisja Wyborcza (zagranica stałe) | 263                 |
-| Obwodowa Komisja Wyborcza (statki)          | 5                   |
-| *Razem*                                     | 25.773              |
+| Komisja                                                |              Liczba |
+|--------------------------------------------------------|--------------------:|
+| Okręgowa Komisja Wyborcza (ustala PKW)                 |                  47 |
+| Obwodowa Komisja Wyborcza (Polska) - powszechne        |              24.145 |
+| Obwodowa Komisja Wyborcza (Polska) - odrębne           |               1.360 |
+| Obwodowa Komisja Wyborcza (zagranica stałe)            | 263                 |
+| Obwodowa Komisja Wyborcza (statki)                     | 5                   |
+| *Razem*                                                | 25.773              |
 (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
 armatorów)
 
 ## Wybory do Sejmu - 2011
 
-| Komisja                                     |              Liczba |
-|---------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)      |                  13 |
-| Obwodowa Komisja Wyborcza (Polska)          | powszechnych 25.909 |
-| Obwodowa Komisja Wyborcza (Polska)          |      odrębnych 1576 |
-| Obwodowa Komisja Wyborcza (zagranica stałe) | 174                 |
-| Obwodowa Komisja Wyborcza (statki)          | 5                   |
-| *Razem*                                     | 25.993              |
+| Komisja                                         |              Liczba |
+|-------------------------------------------------|--------------------:|
+| Okręgowa Komisja Wyborcza (ustala PKW)          |                  13 |
+| Obwodowa Komisja Wyborcza (Polska) - powszechne |              25.909 |
+| Obwodowa Komisja Wyborcza (Polska) - odrębne    |                1576 |
+| Obwodowa Komisja Wyborcza (zagranica stałe)     | 174                 |
+| Obwodowa Komisja Wyborcza (statki)              | 5                   |
+| *Razem*                                         | 25.993              |
 (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
 armatorów)
 
 ## Wybory do Senatu - 2011
 
-| Komisja                                     |              Liczba |
-|---------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)      |                  13 |
-| Obwodowa Komisja Wyborcza (Polska)          | powszechnych 25.909 |
-| Obwodowa Komisja Wyborcza (Polska)          |      odrębnych 1576 |
-| Obwodowa Komisja Wyborcza (zagranica stałe) | 174                 |
-| Obwodowa Komisja Wyborcza (statki)          | 5                   |
-| *Razem*                                     | 25.993              |
+| Komisja                                        |              Liczba |
+|------------------------------------------------|--------------------:|
+| Okręgowa Komisja Wyborcza (ustala PKW)         |                  13 |
+| Obwodowa Komisja Wyborcza (Polska) - powszechne|              25.909 |
+| Obwodowa Komisja Wyborcza (Polska) - odrębne   |                1576 |
+| Obwodowa Komisja Wyborcza (zagranica stałe)    | 174                 |
+| Obwodowa Komisja Wyborcza (statki)             | 5                   |
+| *Razem*                                        | 25.993              |
 (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
 armatorów)
 
 ## Wybory do Europarlamentu - 2014
 
-| Komisja                                     |              Liczba |
-|---------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)      |                  13 |
-| Obwodowa Komisja Wyborcza (Polska)          | powszechnych 25.909 |
-| Obwodowa Komisja Wyborcza (Polska)          |      odrębnych 1576 |
-| Obwodowa Komisja Wyborcza (zagranica stałe) | 174                 |
-| Obwodowa Komisja Wyborcza (statki)          | 5                   |
-| *Razem*                                     | 25.993              |
+| Komisja                                        |              Liczba |
+|------------------------------------------------|--------------------:|
+| Okręgowa Komisja Wyborcza (ustala PKW)         |                  13 |
+| Obwodowa Komisja Wyborcza (Polska) - powszechne|              25.909 |
+| Obwodowa Komisja Wyborcza (Polska) - odrębne   |                1576 |
+| Obwodowa Komisja Wyborcza (zagranica stałe)    | 174                 |
+| Obwodowa Komisja Wyborcza (statki)             | 5                   |
+| *Razem*                                        | 25.993              |
 (pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
 armatorów)
 
