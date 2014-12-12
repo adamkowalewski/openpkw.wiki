@@ -1,4 +1,4 @@
-Wszystkie dane na podstawie oficjalnych danych PKW.
+Wszystkie dane na podstawie oficjalnych danych PKW ([pkw.gov.pl](http://www.pkw.gov.pl))
 
 ## Referendum ogólnopolskie - 2003
 
