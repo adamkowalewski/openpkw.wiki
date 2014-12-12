@@ -75,6 +75,7 @@ Wszystkie dane na podstawie oficjalnych danych PKW.
  * sporządza 1 protokół zbiorczy
 * Okręgi wyborcze (Warszawa) - 18
 _(wymaga uzupełnienia)_
+
 * Obwodowa Komisja Wyborcza (tylko Polska) - 25.953 powszechne, 1.482 odrębne
  * sporządza co najmniej 1 protokół do Rady Gminy/Miasta
 
