@@ -26,6 +26,8 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
 * [StyleCop rules](http://www.stylecop.com/docs/StyleCop%20Rules.html)
 
 ### PHP
+* [PSR 1] (http://www.php-fig.org/psr/psr-1/) - Podstawy podstaw, absolutny must-have
+* [PSR 2] (http://www.php-fig.org/psr/psr-2/) - Rozszerzony standard
 * [Zend Framework Coding Standard] (http://framework.zend.com/manual/1.12/en/coding-standard.html) - nie do końca aktualny (brak namespaces)
 * [Symfony2] (http://symfony.com/doc/current/contributing/code/standards.html)
 
