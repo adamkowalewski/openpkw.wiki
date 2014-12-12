@@ -92,7 +92,7 @@ _(zależy od ilości okręgów jednomandatowych "obsługiwanych" przez OKW. Moż
 * RAZEM radnych w Polsce - 46.790
  * w okręgach jednomandatowych - 37.842
  * w okręgach wielomandatowych - 8.948
-  * miasto na prawach powiatu - 1.694
-  * powiat - 6.276
-  * sejmik województw - 555
-  * Warszawa - 423
+  * w miastach na prawach powiatu - 1.694
+  * w radach powiatu - 6.276
+  * w sejmiku województw - 555
+  * w radach dzielnic Warszawy - 423
