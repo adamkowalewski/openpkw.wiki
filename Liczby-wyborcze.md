@@ -73,7 +73,7 @@ Wszystkie dane na podstawie oficjalnych danych PKW.
  * sporządza 1 protokół zbiorczy do Sejmiku Wojewódzkiego
 * Okręgi wyborcze (województwo) - 16
  * sporządza 1 protokół zbiorczy
-* Okręgi wyborcze (Warszawa) - 18
+* Okręgi wyborcze (dzielnice Warszawa) - 18
 _(wymaga uzupełnienia)_
 
 * Obwodowa Komisja Wyborcza (tylko Polska) - 25.953 powszechne, 1.482 odrębne
@@ -104,11 +104,12 @@ Liczba gmin, w których zarejestrowano tylko jednego kandydata na wójta, burmis
 Najwięcej kandydatów na urząd wójta zostało zgłoszonych w gm. Żelazków, woj. wielkopolskie - 9, na urząd burmistrza (9) w ośmiu gminach, na urząd prezydenta miasta w Warszawie i Zgierzu - 11.
 
 Państwowa Komisja Wyborcza przyjęła zawiadomienia o utworzeniu 33 komitetów wyborczych, z tego:
-a) komitety wyborcze partii politycznych - 22
-b) koalicyjne komitety wyborcze - 2
-c) komitety wyborcze stowarzyszeń i organizacji społ. - 6
-d) komitety wyborcze wyborców - 3
+* a) komitety wyborcze partii politycznych - 22
+* b) koalicyjne komitety wyborcze - 2
+* c) komitety wyborcze stowarzyszeń i organizacji społ. - 6
+* d) komitety wyborcze wyborców - 3
+
 Komisarze wyborczy przyjęli zawiadomienia o utworzeniu 12 515 komitetów wyborczych, z tego:
-a)  komitety wyborcze stowarzyszeń i organizacji społ. - 437
-b)  komitety wyborcze wyborców - 12 078
+* a)  komitety wyborcze stowarzyszeń i organizacji społ. - 437
+* b)  komitety wyborcze wyborców - 12 078
 
