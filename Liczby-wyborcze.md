@@ -21,34 +21,32 @@ Wszystkie dane na podstawie oficjalnych danych PKW.
 | Obwodowa Komisja Wyborcza (zagranica stałe)            | 263                 |
 | Obwodowa Komisja Wyborcza (statki)                     | 5                   |
 | *Razem*                                                | 25.773              |
-(pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
-armatorów)
+
 
 ## Wybory do Sejmu - 2011
 
 | Komisja                                         |              Liczba |
 |-------------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)          |                  13 |
-| Obwodowa Komisja Wyborcza (Polska) - powszechne |              25.909 |
-| Obwodowa Komisja Wyborcza (Polska) - odrębne    |                1576 |
-| Obwodowa Komisja Wyborcza (zagranica stałe)     | 174                 |
-| Obwodowa Komisja Wyborcza (statki)              | 5                   |
+| Okręgowa Komisja Wyborcza (ustala PKW)          |                  41 |
+| Obwodowa Komisja Wyborcza (Polska) - powszechne |              24.217 |
+| Obwodowa Komisja Wyborcza (Polska) - odrębne    |               1.505 |
+| Obwodowa Komisja Wyborcza (zagranica stałe)     | 268                 |
+| Obwodowa Komisja Wyborcza (statki)              | 3                   |
 | *Razem*                                         | 25.993              |
-(pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
-armatorów)
+
 
 ## Wybory do Senatu - 2011
 
 | Komisja                                        |              Liczba |
 |------------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)         |                  13 |
-| Obwodowa Komisja Wyborcza (Polska) - powszechne|              25.909 |
-| Obwodowa Komisja Wyborcza (Polska) - odrębne   |                1576 |
-| Obwodowa Komisja Wyborcza (zagranica stałe)    | 174                 |
-| Obwodowa Komisja Wyborcza (statki)             | 5                   |
+| Okręgowa Komisja Wyborcza (po kilka okręgów    |                     |
+| senackich łącznie 100)                         |                  41 |
+| Obwodowa Komisja Wyborcza (Polska) - powszechne|              24.217 |
+| Obwodowa Komisja Wyborcza (Polska) - odrębne   |               1.505 |
+| Obwodowa Komisja Wyborcza (zagranica stałe)    | 268                 |
+| Obwodowa Komisja Wyborcza (statki)             | 3                   |
 | *Razem*                                        | 25.993              |
-(pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
-armatorów)
+
 
 ## Wybory do Europarlamentu - 2014
 
@@ -56,12 +54,11 @@ armatorów)
 |------------------------------------------------|--------------------:|
 | Okręgowa Komisja Wyborcza (ustala PKW)         |                  13 |
 | Obwodowa Komisja Wyborcza (Polska) - powszechne|              25.909 |
-| Obwodowa Komisja Wyborcza (Polska) - odrębne   |                1576 |
+| Obwodowa Komisja Wyborcza (Polska) - odrębne   |               1.576 |
 | Obwodowa Komisja Wyborcza (zagranica stałe)    | 174                 |
 | Obwodowa Komisja Wyborcza (statki)             | 5                   |
-| *Razem*                                        | 25.993              |
-(pozostałe statki zaliczają się do obwodów utworzonych w siedzibie 
-armatorów)
+| *Razem*                                        | 27.664              |
+
 
 ## Wybory samorządowe - 2014
 
@@ -77,11 +74,14 @@ armatorów)
 * Okręgi wyborcze (województwo) - 16
  * sporządza 1 protokół
  * Okręgi wyborcze (Warszawa) - 18
-* Obwodowa Komisja Wyborcza (Polska) - 25.953 powszechne, 1.482 odrębne
+_(wymaga uzupełnienia)_
+* Obwodowa Komisja Wyborcza (tylko Polska) - 25.953 powszechne, 1.482 odrębne
  * sporządza co najmniej 1 protokół do Rady Gminy/Miasta
+_zależy od ilości okręgów jednomandatowych "obsługiwanych" przez OKW. Może również się pojawić wariant gdzie kilka OKW "obsługuje" jeden okręg jednomandatowy_
  * sporządza 1 protokół wójt/burmistrz/prezydent
  * sporządza 1 protokół Rady Powiatu
  * sporządza 1 protokół Sejmik Wojewódzki
+_w przypadku OKW odrębnego - jest możliwość sporządzenie mniejszej ilości protokołów o ile nie ma tam uprawnionych do głosowania na którąś z powyższych rad lub w/b/p_
 * RAZEM OKW w 2014 - 27.435
 * RAZEM członków wszystkich komisji wyborczych - 274.401
 * RAZEM rodzajów kart do głosowania w Polsce - 39.638
