@@ -77,11 +77,15 @@ Wszystkie dane na podstawie oficjalnych danych PKW.
 _(wymaga uzupełnienia)_
 * Obwodowa Komisja Wyborcza (tylko Polska) - 25.953 powszechne, 1.482 odrębne
  * sporządza co najmniej 1 protokół do Rady Gminy/Miasta
-_zależy od ilości okręgów jednomandatowych "obsługiwanych" przez OKW. Może również się pojawić wariant gdzie kilka OKW "obsługuje" jeden okręg jednomandatowy_
+
+_(zależy od ilości okręgów jednomandatowych "obsługiwanych" przez OKW. Może również się pojawić wariant gdzie kilka OKW "obsługuje" jeden okręg jednomandatowy)_
+
  * sporządza 1 protokół wójt/burmistrz/prezydent
  * sporządza 1 protokół Rady Powiatu
  * sporządza 1 protokół Sejmik Wojewódzki
-_w przypadku OKW odrębnego - jest możliwość sporządzenie mniejszej ilości protokołów o ile nie ma tam uprawnionych do głosowania na którąś z powyższych rad lub w/b/p_
+
+(_w przypadku OKW odrębnego - jest możliwość sporządzenie mniejszej ilości protokołów o ile nie ma tam uprawnionych do głosowania na którąś z powyższych rad lub wójt/burmistrz/prezydent_)
+
 * RAZEM OKW w 2014 - 27.435
 * RAZEM członków wszystkich komisji wyborczych - 274.401
 * RAZEM rodzajów kart do głosowania w Polsce - 39.638
