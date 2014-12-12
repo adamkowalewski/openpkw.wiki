@@ -97,3 +97,18 @@ _(zależy od ilości okręgów jednomandatowych "obsługiwanych" przez OKW. Moż
     * w radach powiatu - 6.276
     * w sejmiku województw - 555
     * w radach dzielnic Warszawy - 423
+
+W 1734 okręgach jednomandatowych w 602 gminach niebędących miastami na prawach powiatu zarejestrowano tylko jednego kandydata (nie głosuje się). W gminie Rutka-Tartak w powiecie suwalskim wszystkie 15 mandatów w radzie zostało obsadzonych bez głosowania. Średnio na 1 mandat przypada 4 kandydatów. Najwięcej kandydatów na 1 mandat przypadało w Rudzie Śląskiej (woj. śląskie) - 23.
+
+Liczba gmin, w których zarejestrowano tylko jednego kandydata na wójta, burmistrza lub prezydenta miasta - 247 (głosowanie TAK/NIE).
+Najwięcej kandydatów na urząd wójta zostało zgłoszonych w gm. Żelazków, woj. wielkopolskie - 9, na urząd burmistrza (9) w ośmiu gminach, na urząd prezydenta miasta w Warszawie i Zgierzu - 11.
+
+Państwowa Komisja Wyborcza przyjęła zawiadomienia o utworzeniu 33 komitetów wyborczych, z tego:
+a) komitety wyborcze partii politycznych - 22
+b) koalicyjne komitety wyborcze - 2
+c) komitety wyborcze stowarzyszeń i organizacji społ. - 6
+d) komitety wyborcze wyborców - 3
+Komisarze wyborczy przyjęli zawiadomienia o utworzeniu 12 515 komitetów wyborczych, z tego:
+a)  komitety wyborcze stowarzyszeń i organizacji społ. - 437
+b)  komitety wyborcze wyborców - 12 078
+
