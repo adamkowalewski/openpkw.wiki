@@ -21,6 +21,10 @@ Jedyny słuszny: [PEP-0008](https://www.python.org/dev/peps/pep-0008/)
 * [Linux kernel coding style](https://www.kernel.org/doc/Documentation/CodingStyle)
  * Ten właściwie powinien być zaraz za K&R.
 
+### C++
+* [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html)
+* automatyczny formater i integracja z edytorami dla Google style (http://clang.llvm.org/docs/ClangFormat.html)
+
 ### .NET
 * [C# Coding Conventions](http://msdn.microsoft.com/en-us/library/ff926074.aspx) 
 * [StyleCop rules](http://www.stylecop.com/docs/StyleCop%20Rules.html)
