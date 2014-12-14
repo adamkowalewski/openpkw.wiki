@@ -73,8 +73,26 @@ Wszystkie dane na podstawie oficjalnych danych PKW ([pkw.gov.pl](http://www.pkw.
  * sporządza 1 protokół zbiorczy do Sejmiku Wojewódzkiego
 * Okręgi wyborcze (województwo) - 16
  * sporządza 1 protokół zbiorczy
+____
+WARSZAWA
+
+Okręg wyborczy miasta stołecznego Warszawa - 1
+   * sporządza 1 protokół zbiorczy do rady miasta stołecznego Warszawa
+   * sporządza 1 protokół zbiorczy do Sejmiku woj. Mazowieckiego
+   * sporządza 1 protokół zbiorczy w wyborach Prezydenta miasta stołecznego Warszawa.
+
 * Okręgi wyborcze (dzielnice Warszawa) - 18 Dzielnicowych Komisji Wyborczych
- * ponad 1000 OKW _(wymaga uzupełnienia)_
+   * sporządza 1 protokół zbiorczy do rady dzielnicy
+   * sporządza 1 protokół zbiorczy do rady miasta stołecznego Warszawa
+   * sporządza 1 protokół zbiorczy do Sejmiku woj. Mazowieckiego
+   * sporządza 1 protokół zbiorczy w wyborach Prezydenta miasta stołecznego Warszawa.
+
+ * ponad 1000 OKW _(ilość wymaga uzupełnienia: ..... powszechne, ..... odrębne)_
+   * sporządza 1 protokół do rady dzielnicy
+   * sporządza 1 protokół do rady miasta stołecznego Warszawa
+   * sporządza 1 protokół do Sejmiku woj. Mazowieckiego
+   * sporządza 1 protokół w wyborach Prezydenta miasta stołecznego Warszawa.
+_____
 
 * Obwodowa Komisja Wyborcza (tylko Polska) - 25.953 powszechne, 1.482 odrębne
  * sporządza co najmniej 1 protokół do Rady Gminy/Miasta
@@ -112,4 +130,3 @@ Państwowa Komisja Wyborcza przyjęła zawiadomienia o utworzeniu 33 komitetów 
 Komisarze wyborczy przyjęli zawiadomienia o utworzeniu 12 515 komitetów wyborczych, z tego:
 * a)  komitety wyborcze stowarzyszeń i organizacji społ. - 437
 * b)  komitety wyborcze wyborców - 12 078
-
