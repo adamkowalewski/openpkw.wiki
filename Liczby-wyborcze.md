@@ -89,15 +89,17 @@ Okręg Miasto stołeczne Warszawa - 1 Miejska Komisja Wyborcza (terytorialna) (d
 
 * Okręgi wyborcze (dzielnice Warszawa) - 18 Dzielnicowych Komisji Wyborczych (do Sejmiku na zasadach powiatu)
    * sporządza 1 protokół zbiorczy do rady dzielnicy
+   * sporządza 1 protokół zbiorczy burmistrz dzielnicy
    * sporządza 1 protokół zbiorczy do rady miasta stołecznego Warszawa
    * sporządza 1 protokół zbiorczy do Sejmiku woj. Mazowieckiego
    * sporządza 1 protokół zbiorczy w wyborach Prezydenta miasta stołecznego Warszawa.
 
 * ponad 1000 OKW (ilość wymaga uzupełnienia: ..... powszechne, ..... odrębne)
-  * sporządza co najmniej 1 protokół do rady dzielnicy
+   * sporządza co najmniej 1 protokół do rady dzielnicy
 
 _(zależy od ilości okręgów jednomandatowych "obsługiwanych" przez OKW. Może również się pojawić wariant gdzie kilka OKW "obsługuje" jeden okręg jednomandatowy)_
 
+   * sporządza 1 protokół burmistrz dzielnicy
    * sporządza 1 protokół do rady miasta stołecznego Warszawa
    * sporządza 1 protokół do Sejmiku woj. Mazowieckiego
    * sporządza 1 protokół w wyborach Prezydenta miasta stołecznego Warszawa.
