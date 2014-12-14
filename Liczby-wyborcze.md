@@ -74,6 +74,7 @@ w tym:
 * Okręgi wyborcze (powiat) - 314 + 65 (miasto na prawach powiatu)
  * sporządza 1 protokół zbiorczy do Rady Powiatu
  * sporządza 1 protokół zbiorczy do Sejmiku Wojewódzkiego
+ * sporządza 1 protokół zbiorczy z wyborów prezydenta miasta na prawach powiatu
 
 * Okręgi wyborcze (województwo) - 16
  * sporządza 1 protokół zbiorczy
