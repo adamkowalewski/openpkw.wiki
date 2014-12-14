@@ -40,6 +40,8 @@ Pełnomocnik wyborczy lub upoważniona przez niego osoba może zgłosić tylko p
 W przypadku zgłoszenia do składu obwodowej komisji wyborczej liczby kandydatów przekraczającej dopuszczalny skład komisji, skład komisji ustala się w drodze publicznego losowania przeprowadzonego przez wójta.
 Jeżeli liczba kandydatów zgłoszonych jest mniejsza od dopuszczalnego minimalnego składu liczbowego komisji, uzupełnienia jej składu (do składu minimalnego) dokonuje wójt spośród osób ujętych w stałym rejestrze wyborców tej gminy.
 
+Nie później niż w 5. dniu po powołaniu Obwodowa komisja wyborcza odbywa pierwsze posiedzenie, na którym dokonuje wyboru przewodniczącego komisji i jego zastępcy oraz, po zapoznaniu się z wytycznymi PKW, ustala sposób wykonania swoich zadań.
+Komisja podaje do publicznej wiadomości, w sposób zwyczajowo przyjęty, informację o swoim składzie z uwzględnieniem pełnionych funkcji. W dniu głosowania informację o składzie komisji wywiesza się w lokalu wyborczym.
 
 WARSZAWA wymaga osobnego omówienia - inna ustawa reguluje wybory w mieście
 * 18 Dzielnicowych Komisji Wyborczych
