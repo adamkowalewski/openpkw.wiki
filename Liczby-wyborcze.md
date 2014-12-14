@@ -73,7 +73,7 @@ w tym:
 
 * Okręgi wyborcze (powiat) - 314 + 65 (miasto na prawach powiatu)
  * sporządza 1 protokół zbiorczy do Rady Powiatu
- * sporządza 1 protokół zbiorczy do Sejmiku Wojewódzkiego
+ * sporządza 1 protokół zbiorczy do Sejmiku Wojewódzkiego (niektóre dodatkowo 2 protokół zbiorczy z okręgu do sejmiku)
  * sporządza 1 protokół zbiorczy z wyborów prezydenta miasta na prawach powiatu
 
 * Okręgi wyborcze (województwo) - 16
@@ -81,10 +81,11 @@ w tym:
 
 ***
 WARSZAWA
+Miasto stanowi 1 okręg wyborczy do wyborów prezydenta miasta. Podzielone jest na 3 okręgi wyborcze do sejmiku, 9 okręgów wyborczych do rady miasta, 18 okręgów wyborczych do rady dzielnic i burmistrzów dzielnic.
 
 * Okręg Miasto stołeczne Warszawa - 1 Miejska Komisja Wyborcza (terytorialna) (do rady m.st. Warszawa na zasadach powiatu)
 
-   * sporządza 1 protokół zbiorczy do rady miasta stołecznego Warszawa
+   * sporządza 1 protokół zbiorczy do rady miasta stołecznego Warszawa (z 9 okręgów wyborczych)
    * sporządza 1 protokół zbiorczy w wyborach Prezydenta miasta stołecznego Warszawa.
 
 * Okręgi wyborcze (dzielnice Warszawa) - 18 Dzielnicowych Komisji Wyborczych (do Sejmiku na zasadach powiatu)
