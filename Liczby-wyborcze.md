@@ -15,7 +15,7 @@ Wszystkie dane na podstawie oficjalnych danych PKW ([pkw.gov.pl](http://www.pkw.
 
 | Komisja                                                |              Liczba |
 |--------------------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)                 |                  47 |
+| Okręgowa Komisja Wyborcza                              |                  47 |
 | Obwodowa Komisja Wyborcza (Polska) - powszechne        |              24.145 |
 | Obwodowa Komisja Wyborcza (Polska) - odrębne           |               1.360 |
 | Obwodowa Komisja Wyborcza (zagranica stałe)            | 263                 |
@@ -27,7 +27,7 @@ Wszystkie dane na podstawie oficjalnych danych PKW ([pkw.gov.pl](http://www.pkw.
 
 | Komisja                                         |              Liczba |
 |-------------------------------------------------|--------------------:|
-| Okręgowa Komisja Wyborcza (ustala PKW)          |                  41 |
+| Okręgowa Komisja Wyborcza                       |                  41 |
 | Obwodowa Komisja Wyborcza (Polska) - powszechne |              24.217 |
 | Obwodowa Komisja Wyborcza (Polska) - odrębne    |               1.505 |
 | Obwodowa Komisja Wyborcza (zagranica stałe)     | 268                 |
