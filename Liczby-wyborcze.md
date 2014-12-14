@@ -95,10 +95,15 @@ WARSZAWA
    * sporządza 1 protokół zbiorczy w wyborach Prezydenta miasta stołecznego Warszawa.
 
 * ponad 1000 OKW (ilość wymaga uzupełnienia: ..... powszechne, ..... odrębne)
-  * sporządza 1 protokół do rady dzielnicy
+  * sporządza co najmniej 1 protokół do rady dzielnicy
+
+_(zależy od ilości okręgów jednomandatowych "obsługiwanych" przez OKW. Może również się pojawić wariant gdzie kilka OKW "obsługuje" jeden okręg jednomandatowy)_
+
    * sporządza 1 protokół do rady miasta stołecznego Warszawa
    * sporządza 1 protokół do Sejmiku woj. Mazowieckiego
    * sporządza 1 protokół w wyborach Prezydenta miasta stołecznego Warszawa.
+
+_(w przypadku OKW odrębnego - jest możliwość sporządzenie mniejszej ilości protokołów o ile nie ma tam uprawnionych do głosowania na którąś z powyższych rad lub Prezydenta)_
 
 ***
 
