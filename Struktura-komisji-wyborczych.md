@@ -1,7 +1,12 @@
 # Struktura komisji wyborczych
 
-Organami wyborczymi powoływanymi w związku z zarządzonymi wyborami są odpowiednio okręgowe, rejonowe i terytorialne komisje wyborcze oraz obwodowe komisje wyborcze.
+Organami wyborczymi powoływanymi w związku z zarządzonymi wyborami są odpowiednio:
+*  okręgowe,
+*  rejonowe i terytorialne komisje wyborcze
+*  oraz obwodowe komisje wyborcze.
+
 Terytorialnymi komisjami wyborczymi są wojewódzkie, powiatowe i gminne komisje wyborcze.
+
 Można być członkiem tylko jednej komisji wyborczej. Nie mogą być członkami komisji kandydaci w wyborach, pełnomocnicy wyborczy, pełnomocnicy finansowi oraz mężowie zaufania.
 Członkostwo w komisji wyborczej wygasa z dniem podpisania zgody na kandydowanie w wyborach bądź objęcia funkcji pełnomocnika lub męża zaufania, o których mowa wyżej.
 
@@ -19,14 +24,17 @@ Jeżeli liczba kandydatów zgłoszonych jest mniejsza od dopuszczalnego minimaln
 W skład wojewódzkiej i powiatowej komisji wyborczej oraz komisji wyborczej w mieście na prawach powiatu wchodzi z urzędu, jako jej przewodniczący, sędzia wskazany przez prezesa właściwego miejscowo sądu okręgowego.
 
 **Obwodową komisję wyborczą** powołuje spośród wyborców:
-1) w wyborach do Sejmu i do Senatu, w wyborach Prezydenta Rzeczypospolitej oraz w wyborach do Parlamentu Europejskiego w Rzeczypospolitej Polskiej najpóźniej w 21 dniu przed dniem wyborów – wójt/burmistrz/prezydent,
-2) w wyborach do organów stanowiących jednostek samorządu terytorialnego oraz w wyborach wójtów najpóźniej w 21 dniu przed dniem wyborów – właściwa terytorialna komisja wyborcza
+* 1) w wyborach do Sejmu i do Senatu, w wyborach Prezydenta Rzeczypospolitej oraz w wyborach do Parlamentu Europejskiego w Rzeczypospolitej Polskiej najpóźniej w 21 dniu przed dniem wyborów – wójt/burmistrz/prezydent,
+* 2) w wyborach do organów stanowiących jednostek samorządu terytorialnego oraz w wyborach wójtów najpóźniej w 21 dniu przed dniem wyborów – właściwa terytorialna komisja wyborcza
+
 W skład obwodowej komisji wyborczej powołuje się:
-1) od 6 do 8 osób spośród kandydatów zgłoszonych przez pełnomocników wyborczych lub upoważnione przez nich osoby;
-2) jedną osobę wskazaną przez wójta spośród pracowników samorządowych gminy lub gminnych jednostek organizacyjnych.
-W skład obwodowych komisji wyborczych w obwodach głosowania utworzonych w zakładach opieki zdrowotnej, domach pomocy społecznej, zakładachkarnych, aresztach śledczych oraz oddziałach zewnętrznych takich zakładów i aresztów powołuje się:
-1) od 4 do 6 osób spośród kandydatów zgłoszonych przez pełnomocników wy-borczych lub upoważnione przez nich osoby;
-2) jedną osobę wskazaną przez wójta spośród pracowników jednostki, w której utworzony jest obwód.
+* 1) od 6 do 8 osób spośród kandydatów zgłoszonych przez pełnomocników wyborczych lub upoważnione przez nich osoby;
+* 2) jedną osobę wskazaną przez wójta spośród pracowników samorządowych gminy lub gminnych jednostek organizacyjnych.
+
+W skład obwodowych komisji wyborczych w **odrębnych obwodach głosowania** utworzonych w zakładach opieki zdrowotnej, domach pomocy społecznej, zakładach karnych, aresztach śledczych oraz oddziałach zewnętrznych takich zakładów i aresztów powołuje się:
+* 1) od 4 do 6 osób spośród kandydatów zgłoszonych przez pełnomocników wyborczych lub upoważnione przez nich osoby;
+* 2) jedną osobę wskazaną przez wójta spośród pracowników jednostki, w której utworzony jest obwód.
+
 Kandydatami mogą być tylko osoby ujęte w stałym rejestrze wyborców danej gminy.
 Pełnomocnik wyborczy lub upoważniona przez niego osoba może zgłosić tylko po jednym kandydacie do każdej obwodowej komisji wyborczej na obszarze okręgu wyborczego, w którym została zarejestrowana zgłoszona przez niego lista kandydatów na posłów, posłów do Parlamentu Europejskiego, radnych lub zarejestrowany został kandydat na Prezydenta Rzeczypospolitej, senatora lub wójta. Zgłoszenia w wyborach do Sejmu i do Senatu, w wyborach Prezydenta Rzeczypospolitej oraz w wyborach do Parlamentu Europejskiego w Rzeczypospolitej Polskiej dokonuje się najpóźniej w 23 dniu przed dniem wyborów. Zgłoszenia w wyborach do organów stanowiących jednostek samorządu terytorialnego oraz w wyborach wójtów dokonuje się najpóźniej w 30 dniu przed dniem wyborów.
 W przypadku zgłoszenia do składu obwodowej komisji wyborczej liczby kandydatów przekraczającej dopuszczalny skład komisji, skład komisji ustala się w drodze publicznego losowania przeprowadzonego przez wójta.
@@ -34,5 +42,5 @@ Jeżeli liczba kandydatów zgłoszonych jest mniejsza od dopuszczalnego minimaln
 
 
 WARSZAWA wymaga osobnego omówienia - inna ustawa reguluje wybory w mieście
-18 Dzielnicowych Komisji Wyborczych
-ponad 1000 OKW (?)
+* 18 Dzielnicowych Komisji Wyborczych
+* ponad 1000 OKW (?)
