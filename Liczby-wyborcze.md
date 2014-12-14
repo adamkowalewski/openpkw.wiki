@@ -82,12 +82,12 @@ w tym:
 ***
 WARSZAWA
 
-Miasto stołeczne Warszawa - 1 Miejska Komisja Terytorialna
+Okręg Miasto stołeczne Warszawa - 1 Miejska Komisja Wyborcza (terytorialna) (do rady m.st. Warszawa na zasadach powiatu)
+
    * sporządza 1 protokół zbiorczy do rady miasta stołecznego Warszawa
-   * sporządza 1 protokół zbiorczy do Sejmiku woj. Mazowieckiego (???? sprawdzić)
    * sporządza 1 protokół zbiorczy w wyborach Prezydenta miasta stołecznego Warszawa.
 
-* Okręgi wyborcze (dzielnice Warszawa) - 18 Dzielnicowych Komisji Wyborczych
+* Okręgi wyborcze (dzielnice Warszawa) - 18 Dzielnicowych Komisji Wyborczych (do Sejmiku na zasadach powiatu)
    * sporządza 1 protokół zbiorczy do rady dzielnicy
    * sporządza 1 protokół zbiorczy do rady miasta stołecznego Warszawa
    * sporządza 1 protokół zbiorczy do Sejmiku woj. Mazowieckiego
