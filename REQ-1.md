@@ -1,7 +1,7 @@
 # Nazwa
 Pakiet wymagań na funkcji realizowanych przez system
 # Opis
-W pakiecie ujęto wszystkie wymagania odnoszące się do funkcji realizowanych przez OpenPKW.
+ * [Funkcje podstawowe](REQ-11)
 # Prioryt
 MUST
 # Komentarz
