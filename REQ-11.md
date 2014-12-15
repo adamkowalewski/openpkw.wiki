@@ -16,5 +16,7 @@ COULD
 # Komentarz
 Wymaganie nie precyzuje szczegółowości zasad wsparcia, ale tylko wskazuje, że OpenPKW było korzystne utworzenie systemu do obsługi wszystkie możliwe wyborów odbywających się w Polsce. 
 
+# Dyskusja
+[em_be] To tylko propozycja.
 
 
