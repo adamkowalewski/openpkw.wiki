@@ -1,0 +1,1 @@
+Wymagania odnoszące sie do funkcji systemu.
