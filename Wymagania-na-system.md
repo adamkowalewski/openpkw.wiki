@@ -14,6 +14,7 @@
  * **Priorytet** zgodny z [MoSCoW](http://en.wikipedia.org/wiki/MoSCoW_method).
  * Wymaganie może posiadać **Komentarz** przeznaczony do doprecyzowania, wyjaśnienia, uzasadnienia wymagania.
  * Wymaganie może posiadać **Dyskusję** przeznaczoną dla wymiany informacji zw. z wymaganiem.
+  * głos w Dyskusji powinien być oznaczony identyfikatorem osoby z github.
 * Pakiet wymagań jest stosownie opisanym i identyfikowanym wymaganiem agregującym.
 * Pakiet wymagań identyfikowane są przedrostkiem cyfr wspólnych dla wszystkich zaagregowanych wymagań.
 * Opis pakietu wymagań zawiera listę odnośników do agregowanych pakietów lub wymagań.
