@@ -1,5 +1,7 @@
 Wszystkie dane na podstawie oficjalnych danych PKW ([pkw.gov.pl](http://www.pkw.gov.pl))
 
+Dokładniejsze informacje o rodzajach komisji wyborczych [TUTAJ](https://github.com/openpkw/openpkw/wiki/Struktura-komisji-wyborczych)
+
 ## Referendum ogólnopolskie - 2003
 
 | Komisja                                     | Liczba |
