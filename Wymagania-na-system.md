@@ -1,6 +1,6 @@
 # Wymagania na OpenPKW
-* [REQ-1-Wymagania funkcjonalne](REQ-1)
-* [REQ-2-Wymagania pozafunkcjonalne](REQ-2)
+* [Wymagania funkcjonalne](REQ-1)
+* [Wymagania pozafunkcjonalne](REQ-2)
 
 # Zasady tworzenia wymagań
 * Identyfikator wymagania powinien być postaci `REQ-abcdef`, gdzie `abcdef` jest liczbą. Zakłada się, że:
