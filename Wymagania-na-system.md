@@ -8,8 +8,7 @@
  * a=2 wskazuje na wymagania pozafunkcjonalne.
  * kolejne cyfry przydzielane będą zgodnie z potrzebami na np. podpakiety wymagań.
 * Identyfikator wymagania jest identyfikatorem podstrony zawierającej opis wymagania.
-* Każde wymaganie posiada swoją podstronę.
- * Podstrona wymagania powinna zawierać:
+* Każde wymaganie posiada swoją podstronę zawierającą:
  * **Nazwę** Pozwalającą zorientować się w istocie wymagania.
  * **Opis** rozszerzający nazwę.
  * **Priorytet** zgodny z [MoSCoW](http://en.wikipedia.org/wiki/MoSCoW_method).
