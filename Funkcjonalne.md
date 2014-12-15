@@ -1,1 +1,0 @@
-Wymagania odnoszące sie do funkcji realizowanych przez system.
