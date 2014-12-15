@@ -14,7 +14,7 @@ OpenPKW powinien wspierać obsługę wszystkich wyborów i referendów, które o
 COULD
 
 # Komentarz
-Wymaganie nie precyzuje szczegółowości zasad wsparcia, ale tylko wskazuje, że OpenPKW było korzystne utworzenie systemu do obsługi wszystkie możliwe wyborów odbywających się w Polsce. 
+Wymaganie nie precyzuje szczegółowości zasad obsługi, ale tylko wskazuje, że korzystne byłoby utworzenie systemu do obsługi wszystkich wyborów odbywających się w Polsce. 
 
 # Dyskusja
 [em_be] To tylko propozycja.
