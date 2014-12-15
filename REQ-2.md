@@ -11,3 +11,6 @@ MUST
 
 # Komentarz
 
+# Dyskusja
+[em_be] To tylko propozycja.
+
