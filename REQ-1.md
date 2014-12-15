@@ -7,3 +7,6 @@ Pakiet wymagań na funkcje realizowane przez system.
 MUST
 
 # Komentarz
+
+# Dyskusja
+[em_be] To tylko propozycja.
