@@ -9,6 +9,7 @@
  * kolejne cyfry przydzielane będą zgodnie z potrzebami na np. podpakiety wymagań.
 * Identyfikator wymagania jest identyfikatorem podstrony zawierające opis wymagania.
 * Pakiety wymagań identyfikowane są przedrostkiem cyfr wspólnych dla wszystkich ujętych w nich wymagań.
+* Pakiety wymagań jest stosownie opisanym i identyfikowanym wymaganiem agregującym.
 * Każde wymagania posiada swoją podstronę.
  * Podstrona wymagania powinna zawierać:
  * **Nazwę** Pozwalającą zorientować się w istocie wymagania.
