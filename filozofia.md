@@ -1,4 +1,5 @@
 [wersja bardzo robocza - ale od czegoś trzeba zacząć]
+
 Niniejsza strona ma przedstawić filozofię działania systemu openPKW:
 
 ## Cel pierwszorzędny:
