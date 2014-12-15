@@ -1,6 +1,6 @@
 # Nazwa
-Obsługa wszystkich polskich wyborów i referendów.
-Polsce.
+Pakiet wymagań obsługa wszystkich wyborów i referendów odbywających się w Polsce.
+
 # Opis
 OpenPKW powinien wspierać obsługę wszystkich wyborów i referendów, które odbywają się w Polsce.
  * [Wybory samorządowe](REQ-111)
