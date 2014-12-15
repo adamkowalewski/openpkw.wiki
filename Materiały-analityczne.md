@@ -1,0 +1,1 @@
+ * [Stan prawny](Zbiór-odnośników-do-aktów-prawnych-dotyczących-wyborów-w-RP).
