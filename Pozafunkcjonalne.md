@@ -1,4 +1,4 @@
 Wymagania odnoszące do pożądanych własności systemu.
-* [1-Bezpieczeństwo](Bezpieczeństwo)
-* [2-Wydajność](Wydajność)
-* [3-Skalowalność](Skalowalność)
+* [21-Bezpieczeństwo](Bezpieczeństwo)
+* [22-Wydajność](Wydajność)
+* [23-Skalowalność](Skalowalność)
