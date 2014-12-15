@@ -1,1 +1,0 @@
-Patrz "[[Wizja]]"
