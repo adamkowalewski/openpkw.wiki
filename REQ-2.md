@@ -5,7 +5,7 @@ Pakiet wymagań pozafunkcjonalnych niezbędnych dla poprawnego funkcjonowania Op
 * [Bezpieczeństwo](REQ-21)
 * [Wydajność](REQ-22)
 * [Skalowalność](REQ-23)
-* [Otwartość](REQ-23)
+* [Otwartość](REQ-24)
 
 # Priorytet
 MUST
