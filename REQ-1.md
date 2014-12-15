@@ -1,5 +1,5 @@
 # Nazwa
-Pakiet wymagań na funkcji realizowanych przez system.
+Pakiet wymagań na funkcje realizowane przez system.
 # Opis
  * [Funkcje podstawowe](REQ-11)
 
