@@ -7,7 +7,7 @@
  * a=1 wskazuje na wymagania funkcjonalne.
  * a=2 wskazuje na wymagania pozafunkcjonalne.
  * kolejne cyfry przydzielane będą zgodnie z potrzebami na np. podpakiety wymagań.
-* Identyfikator wymagania jest identyfikatorem podstrony zawierające opis wymagania.
+* Identyfikator wymagania jest identyfikatorem podstrony zawierającej opis wymagania.
 * Każde wymagania posiada swoją podstronę.
  * Podstrona wymagania powinna zawierać:
  * **Nazwę** Pozwalającą zorientować się w istocie wymagania.
