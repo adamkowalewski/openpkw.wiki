@@ -13,6 +13,6 @@
  * **Opis** rozszerzający nazwę.
  * **Priorytet** zgodny z [MoSCoW](http://en.wikipedia.org/wiki/MoSCoW_method).
  * Wymaganie może posiadać **Komentarz** przeznaczony do doprecyzowania, wyjaśnienia, uzasadnienia wymagania.
-* Pakiety wymagań identyfikowane są przedrostkiem cyfr wspólnych dla wszystkich ujętych w nich wymagań.
-* Pakiety wymagań jest stosownie opisanym i identyfikowanym wymaganiem agregującym.
+* Pakiet wymagań jest stosownie opisanym i identyfikowanym wymaganiem agregującym.
+* Pakiet wymagań identyfikowane są przedrostkiem cyfr wspólnych dla wszystkich zaagregowanych wymagań.
 * Opis pakietu wymagań zawiera listę odnośników do agregowanych pakietów lub wymagań.
