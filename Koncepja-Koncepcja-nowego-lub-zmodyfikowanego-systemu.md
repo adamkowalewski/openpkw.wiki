@@ -5,6 +5,7 @@
 1. System ma za zadanie w najkrótszym czasie przedstawić opinii publicznej wyniki wyborów. 
 1. System ma za zadanie umożliwić kontrolę poprawności wyborów przez opinię publiczną.
 1. System ma za zadanie prezentować cząstkowe wyniki wyborów - w miarę spływania protokołów.
+
 # Reguły i ograniczenia nowego lub zmodyfikowanego systemu
 # Opis nowego lub zmodyfkowanego systemu
 # Właściciele i użytkownicy systemu
