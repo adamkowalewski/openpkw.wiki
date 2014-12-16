@@ -1,4 +1,4 @@
-Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras/swe/MIL-STD/498/OCD-DID.PDF) dostosowanym do charakteru przedsięwzięcia.
+Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras/swe/MIL-STD/498/OCD-DID.PDF).
 
 # [Wprowadzenie](Koncepcja-wprowadzenie)
 # [Opis bieżącego rozwiązania](Koncepcja-Opis-bieżącego-rozwiązania)
