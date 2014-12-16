@@ -6,9 +6,6 @@ Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras
 # [Koncepcja nowego lub zmodyfikowanego systemu](Koncepja-Koncepcja-nowego-lub-zmodyfikowanego-systemu)
 # [Konsekwencje wprowadzenia zmian](Koncepcja-Konsekwencje-wprowadzenia-zmian)
 # [Analiza propozycji](Koncepcja-Analiza-propozycji)
-## Podsumowanie zalet nowego rozwiązania
-## Podsumowanie wad i ograniczeń nowego rozwiązania
-## Alternatywne rozwiązania
 
 
 
