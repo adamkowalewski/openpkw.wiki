@@ -1,5 +1,3 @@
-# Opis zakresu zmian
-# Uzasadnienie zmian
-# Priorytety zmian
-# Rozważane i odrzucone zmiany
-# Założenia i ograniczenia
+# Konsekwencje operacyjne
+# Konsekwencje organizacyjne
+# Konsekwencje w trakcie rozwoju systemu
