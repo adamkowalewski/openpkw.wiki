@@ -1,5 +1,55 @@
-[wersja bardzo robocza - ale od czegoś trzeba zacząć]
+# Wprowadzenie
+Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras/swe/MIL-STD/498/OCD-DID.PDF) dostosowanym do charakteru przedsięwzięcia
+## Przegląd systemu
+## Dokumenty związane
+# Opis bieżącego rozwiązania
+## Opis kontekstu, celów i zakresu systemu
+## Reguły i ograniczenia bieżącego systemu
+## Opis bieżącej sytuacji
+### Środowisko operacyjne
+### Główne składniki systemu i ich powiązania
+### Interfejsy do systemów i procedur zewnętrznych
+### Możliwości i funkcji obecnego rozwiązania
+### Charakterystyki wydajnościowe
+### Charakterystyki jakościowe: wiarygodność, zarządzalność, dostępność, otwartość, przenośność, użyteczność, wydajność
+### Wymagania w zakresie bezpieczeństwa, BHP, prywatności i ciągłości działań
+## Właściciele i użytkownicy systemu
+## Koncepcja wsparcia technicznego
+# Uzasadnienie potrzeby zmian
+## Opis zakresu zmian
+## Uzasadnienie zmian
+## Priorytety zmian
+## Rozważane i odrzucone zmiany
+## Założenia i ograniczenia
+# Koncepcja nowego lub zmodyfikowanego systemu
+## Opis kontekstu, celów i zakresu systemu
+## Reguły i ograniczenia nowego lub zmodyfikowanego systemu
+## Opis nowego lub zmodyfkowanego systemu
+## Właściciele i użytkownicy systemu
+## Koncepcja wsparcia technicznego
+## Scenariusze działań operacyjnych
+# Konsekwencje wprowadzenia zmian
+## Konsekwencje operacyjne
+## Konsekwencje organizacyjne
+## Konsekwencje w trakcie rozwoju systemu
+# Analiza propozycji
+## Podsumowanie zalet nowego rozwiązania
+## Podsumowanie wad i ograniczeń nowego rozwiązania
+## Alternatywne rozwiązania
 
+
+
+
+
+
+
+
+
+
+
+
+[wersja bardzo robocza - ale od czegoś trzeba zacząć]
+[em_be: do wykorzystania w docelowym dokumencie]
 Niniejsza strona ma przedstawić filozofię działania systemu openPKW:
 
 ## Cel pierwszorzędny:
