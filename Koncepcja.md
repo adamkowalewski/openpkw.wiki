@@ -23,6 +23,13 @@ Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras
 ## Założenia i ograniczenia
 # Koncepcja nowego lub zmodyfikowanego systemu
 ## Opis kontekstu, celów i zakresu systemu
+1. System ma na celu ułatwić i przyspieszyć przeprowadzenie wyborów, poprzez generację protokołów Obwodowych Komisji Wyborczych, przekazanie danych z tych protokołów do jednostek nadrzędnych za pomocą internetu, umożliwienie szybkiej weryfikacji przesłanych protokołów z protokołami papierowymi podpisanymi przez członków OKW.
+1. System ma na celu zabezpieczyć przed możliwością sfałszowania lub utrudnienia wyborów.
+1. System ma za zadanie wykryć i zgłosić wszelkie potencjalne wystąpienia podejrzenia sfałszowania wyborów, które są w zasięgu systemu informatycznego.
+1. System ma za zadanie w najkrótszym czasie przedstawić opinii publicznej wyniki wyborów. 
+1. System ma za zadanie umożliwić kontrolę poprawności wyborów przez opinię publiczną.
+1. System ma za zadanie prezentować cząstkowe wyniki wyborów - w miarę spływania protokołów.
+
 ## Reguły i ograniczenia nowego lub zmodyfikowanego systemu
 ## Opis nowego lub zmodyfkowanego systemu
 ## Właściciele i użytkownicy systemu
@@ -52,16 +59,3 @@ Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras
 [em_be: do wykorzystania w docelowym dokumencie]
 Niniejsza strona ma przedstawić filozofię działania systemu openPKW:
 
-## Cel pierwszorzędny:
-1. System ma na celu ułatwić i przyspieszyć przeprowadzenie wyborów, poprzez generację protokołów Obwodowych Komisji Wyborczych, przekazanie danych z tych protokołów do jednostek nadrzędnych za pomocą internetu, umożliwienie szybkiej weryfikacji przesłanych protokołów z protokołami papierowymi podpisanymi przez członków OKW.
-
-## Cele drugorzędne:
-1. System ma na celu zabezpieczyć przed możliwością sfałszowania lub utrudnienia wyborów.
-2. System ma za zadanie wykryć i zgłosić wszelkie potencjalne wystąpienia podejrzenia sfałszowania wyborów, które są w zasięgu systemu informatycznego.
-
-## Cele trzeciorzędne:
-1. System ma za zadanie w najkrótszym czasie przedstawić opinii publicznej wyniki wyborów. 
-2. System ma za zadanie umożliwić kontrolę poprawności wyborów przez opinię publiczną.
-
-## Cele czwartorzędne:
-1. System ma za zadanie prezentować cząstkowe wyniki wyborów - w miarę spływania protokołów.
