@@ -1,8 +1,8 @@
-# Wprowadzenie
+# [Wprowadzenie](Koncepcja-wprowadzenie)
 Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras/swe/MIL-STD/498/OCD-DID.PDF) dostosowanym do charakteru przedsięwzięcia
 ## Przegląd systemu
 ## Dokumenty związane
-# Opis bieżącego rozwiązania
+# [Opis bieżącego rozwiązania](Koncepcja-Opis-bieżącego-rozwiązania)
 ## Opis kontekstu, celów i zakresu systemu
 ## Reguły i ograniczenia bieżącego systemu
 ## Opis bieżącej sytuacji
@@ -15,13 +15,13 @@ Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras
 ### Wymagania w zakresie bezpieczeństwa, BHP, prywatności i ciągłości działań
 ## Właściciele i użytkownicy systemu
 ## Koncepcja wsparcia technicznego
-# Uzasadnienie potrzeby zmian
+# [Uzasadnienie potrzeby zmian](Koncepcja-Uzasadnienie-potrzeby-zmian)
 ## Opis zakresu zmian
 ## Uzasadnienie zmian
 ## Priorytety zmian
 ## Rozważane i odrzucone zmiany
 ## Założenia i ograniczenia
-# Koncepcja nowego lub zmodyfikowanego systemu
+# [Koncepcja nowego lub zmodyfikowanego systemu](Koncepja-Koncepcja-nowego-lub-zmodyfikowanego-systemu)
 ## Opis kontekstu, celów i zakresu systemu
 1. System ma na celu ułatwić i przyspieszyć przeprowadzenie wyborów, poprzez generację protokołów Obwodowych Komisji Wyborczych, przekazanie danych z tych protokołów do jednostek nadrzędnych za pomocą internetu, umożliwienie szybkiej weryfikacji przesłanych protokołów z protokołami papierowymi podpisanymi przez członków OKW.
 1. System ma na celu zabezpieczyć przed możliwością sfałszowania lub utrudnienia wyborów.
@@ -35,11 +35,11 @@ Organizację dokumentu wzorowano na [MIL 498](http://www.fisica.uniud.it/~cabras
 ## Właściciele i użytkownicy systemu
 ## Koncepcja wsparcia technicznego
 ## Scenariusze działań operacyjnych
-# Konsekwencje wprowadzenia zmian
+# [Konsekwencje wprowadzenia zmian](Koncepcja-Konsekwencje-wprowadzenia-zmian)
 ## Konsekwencje operacyjne
 ## Konsekwencje organizacyjne
 ## Konsekwencje w trakcie rozwoju systemu
-# Analiza propozycji
+# [Analiza propozycji](Koncepcja-Analiza-propozycji)
 ## Podsumowanie zalet nowego rozwiązania
 ## Podsumowanie wad i ograniczeń nowego rozwiązania
 ## Alternatywne rozwiązania
