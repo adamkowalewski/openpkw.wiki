@@ -1,12 +1,12 @@
-# Opis kontekstu, celów i zakresu systemu
-# Reguły i ograniczenia bieżącego systemu
-# Opis bieżącej sytuacji
-## Środowisko operacyjne
-## Główne składniki systemu i ich powiązania
-## Interfejsy do systemów i procedur zewnętrznych
-## Możliwości i funkcji obecnego rozwiązania
-## Charakterystyki wydajnościowe
-## Charakterystyki jakościowe: wiarygodność, zarządzalność, dostępność, otwartość, przenośność, użyteczność, wydajność
-## Wymagania w zakresie bezpieczeństwa, BHP, prywatności i ciągłości działań
-# Właściciele i użytkownicy systemu
-# Koncepcja wsparcia technicznego
+1. Opis kontekstu, celów i zakresu systemu
+1. Reguły i ograniczenia bieżącego systemu
+1. Opis bieżącej sytuacji
+ 1. Środowisko operacyjne
+ 1. Główne składniki systemu i ich powiązania
+ 1. Interfejsy do systemów i procedur zewnętrznych
+ 1. Możliwości i funkcji obecnego rozwiązania
+ 1. Charakterystyki wydajnościowe
+ 1. Charakterystyki jakościowe: wiarygodność, zarządzalność, dostępność, otwartość, przenośność, użyteczność, wydajność
+ 1. Wymagania w zakresie bezpieczeństwa, BHP, prywatności i ciągłości działań
+1. Odbiorcy i użytkownicy systemu
+1. Koncepcja wsparcia technicznego
