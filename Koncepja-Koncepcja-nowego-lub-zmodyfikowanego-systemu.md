@@ -9,19 +9,21 @@
 1. Opis nowego lub zmodyfkowanego systemu
 1. Odbiorcy i użytkownicy systemu
 
- Rozważane jest rozszerzenie [odbiorców i użytkowników](Koncepcja-Opis-bieżącego-rozwiązania) bieżącego systemu PKW o dodatkowe podmioty.
+Rozważane jest rozszerzenie [odbiorców i użytkowników](Koncepcja-Opis-bieżącego-rozwiązania) bieżącego systemu PKW o dodatkowe podmioty.
 
- Dodatkowi [odbiorcy](Słownik#odbiorca-openpkw) systemu:
- * niezależne od PKW podmioty nadzorujące przebieg wyborów:
-  * partie polityczne, 
-  * społeczności lokalne,
-  * organizacje pozarządowe, 
- * podmioty zajmujące się prowadzeniem sondaży wyborczych.
+Dodatkowi [odbiorcy](Słownik#odbiorca-openpkw) systemu:
 
- Dodatkowi [użytkownicy](Słownik#użytkownik-openpkw) systemu:
- * pracownicy podmiotów niezależnych od PKW będących odbiorcami OpenPKW,
- * wyborcy (głosowanie elektroniczne),
- * media.
+* niezależne od PKW podmioty nadzorujące przebieg wyborów:
+ * partie polityczne, 
+ * społeczności lokalne,
+ * organizacje pozarządowe, 
+* podmioty zajmujące się prowadzeniem sondaży wyborczych.
+
+Dodatkowi [użytkownicy](Słownik#użytkownik-openpkw) systemu:
+
+* pracownicy podmiotów niezależnych od PKW będących odbiorcami OpenPKW,
+* wyborcy - głosowanie elektroniczne,
+* media.
 
 1. Koncepcja wsparcia technicznego
 1. Scenariusze działań operacyjnych
