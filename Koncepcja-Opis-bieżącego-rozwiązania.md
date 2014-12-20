@@ -9,8 +9,11 @@
  1. Charakterystyki jakościowe: wiarygodność, zarządzalność, dostępność, otwartość, przenośność, użyteczność, wydajność
  1. Wymagania w zakresie bezpieczeństwa, BHP, prywatności i ciągłości działań
 1. Odbiorcy i użytkownicy systemu
+
  Jedynym odbiorcą bieżącego systemu jest PKW. 
+
  Użytkownikami systemu są:
- * Komisje 
+ * Okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych)
+ * Pracownicy PKW
 
 1. Koncepcja wsparcia technicznego
