@@ -10,10 +10,10 @@
  1. Wymagania w zakresie bezpieczeństwa, BHP, prywatności i ciągłości działań
 1. Odbiorcy i użytkownicy systemu
 
- Jedynym [odbiorcą](Słownik#odbiorca-openpkw) bieżącego systemu jest PKW. 
+Jedynym [odbiorcą](Słownik#odbiorca-openpkw) bieżącego systemu jest PKW. 
 
- [Użytkownikami](Słownik#użytkownik-openpkw) systemu są:
- * okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych),
- * pracownicy PKW.
+[Użytkownikami](Słownik#użytkownik-openpkw) systemu są:
+* okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych),
+* pracownicy PKW.
 
 1. Koncepcja wsparcia technicznego
