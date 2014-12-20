@@ -1,5 +1,5 @@
-# Opis zakresu zmian
-# Uzasadnienie zmian
-# Priorytety zmian
-# Rozważane i odrzucone zmiany
-# Założenia i ograniczenia
+1. Opis zakresu zmian
+1. Uzasadnienie zmian
+1. Priorytety zmian
+1. Rozważane i odrzucone zmiany
+1. Założenia i ograniczenia
