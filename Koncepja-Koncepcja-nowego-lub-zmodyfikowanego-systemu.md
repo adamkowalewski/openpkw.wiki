@@ -8,5 +8,23 @@
 1. Reguły i ograniczenia nowego lub zmodyfikowanego systemu
 1. Opis nowego lub zmodyfkowanego systemu
 1. Odbiorcy i użytkownicy systemu
+ Planowani odbiorcy systemu:
+ * odbiorca główny - PKW,
+ * niezależne od PKW podmioty nadzorujące przebieg wyborów: (?)
+  * partie polityczne
+  * społeczności lokalne
+  * organizacje pozarządowe
+ * podmioty zajmujące się prowadzeniem sondaży wyborczych (?)
+
+ Planowani użytkownicy systemu:
+ * okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych),
+ * pracownicy PKW,
+ * pracownicy podmiotów niezależnych od PKW będących odbiorcami OpenPKW, (?)
+ * wyborcy (głosowanie elektroniczne) (?)
+ * media (?)
+ 
+ * Okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych),
+ * Pracownicy PKW.
+
 1. Koncepcja wsparcia technicznego
 1. Scenariusze działań operacyjnych
