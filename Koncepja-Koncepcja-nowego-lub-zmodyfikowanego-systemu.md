@@ -8,16 +8,17 @@
 1. Reguły i ograniczenia nowego lub zmodyfikowanego systemu
 1. Opis nowego lub zmodyfkowanego systemu
 1. Odbiorcy i użytkownicy systemu
+
  Rozważane jest rozszerzenie [odbiorców i użytkowników](Koncepcja-Opis-bieżącego-rozwiązania) bieżącego systemu PKW o dodatkowe podmioty.
 
- Dodatkowi odbiorcy systemu:
+ Dodatkowi [odbiorcy](Słownik#odbiorca-openpkw) systemu:
  * niezależne od PKW podmioty nadzorujące przebieg wyborów:
   * partie polityczne, 
   * społeczności lokalne,
   * organizacje pozarządowe, 
  * podmioty zajmujące się prowadzeniem sondaży wyborczych.
 
- Dodatkowi użytkownicy systemu:
+ Dodatkowi [użytkownicy](Słownik#użytkownik-openpkw) systemu:
  * pracownicy podmiotów niezależnych od PKW będących odbiorcami OpenPKW,
  * wyborcy (głosowanie elektroniczne),
  * media.
