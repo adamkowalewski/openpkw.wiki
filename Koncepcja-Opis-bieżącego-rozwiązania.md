@@ -13,7 +13,7 @@
  Jedynym odbiorcą bieżącego systemu jest PKW. 
 
  Użytkownikami systemu są:
- * Okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych)
- * Pracownicy PKW
+ * Okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych),
+ * Pracownicy PKW.
 
 1. Koncepcja wsparcia technicznego
