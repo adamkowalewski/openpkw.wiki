@@ -1,2 +1,2 @@
-# Przegląd systemu
-# Dokumenty związane
+* Przegląd systemu
+* Dokumenty związane
