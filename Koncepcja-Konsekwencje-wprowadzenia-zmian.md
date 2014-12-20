@@ -1,3 +1,3 @@
-# Konsekwencje operacyjne
-# Konsekwencje organizacyjne
-# Konsekwencje w trakcie rozwoju systemu
+1. Konsekwencje operacyjne
+1. Konsekwencje organizacyjne
+1. Konsekwencje w trakcie rozwoju systemu
