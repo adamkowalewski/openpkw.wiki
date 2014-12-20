@@ -21,10 +21,7 @@
  Dodatkowi [użytkownicy](Słownik#użytkownik-openpkw) systemu:
  * pracownicy podmiotów niezależnych od PKW będących odbiorcami OpenPKW,
  * wyborcy (głosowanie elektroniczne),
- * media.
- 
- * okręgowe, rejonowe, terytorialne i obwodowe [komisje wyborcze](Struktura-komisji-wyborczych),
- * pracownicy PKW.
+ * media,
 
 1. Koncepcja wsparcia technicznego
 1. Scenariusze działań operacyjnych
