@@ -12,9 +12,9 @@
  Planowani odbiorcy systemu:
  * odbiorca główny - PKW,
  * niezależne od PKW podmioty nadzorujące przebieg wyborów: (?)
-  * partie polityczne
-  * społeczności lokalne
-  * organizacje pozarządowe
+  * partie polityczne (?), 
+  * społeczności lokalne (?),
+  * organizacje pozarządowe (?), 
  * podmioty zajmujące się prowadzeniem sondaży wyborczych (?)
 
  Planowani użytkownicy systemu:
