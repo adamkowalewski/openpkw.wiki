@@ -12,11 +12,8 @@ Jako członek komisji wyborczej chcę zweryfikować poprawność protokołu wybo
 
 Na tym etapie pomijamy wielokrotne wprowadzanie danych (tj. raz z góry na dół, drugi raz z dołu do góry).
 
-**Reguły walidacji (wstępne)**
-Główka protokołu (pierwszy prostokąt) jest wypełniany automatycznie po ściągnięciu odpowiedniego pliku konfiguracyjnego z serwera PKW.
-To samo z nazwiskami kandydatów i nazwiskami i funkcjami członków Komisji (9 członków, 1 Przewodniczący, 1 zastępca)
-
 Walidacje (część na początek) - info od Przemka:
+* Główka protokołu (pierwszy prostokąt) jest wypełniany automatycznie po ściągnięciu odpowiedniego pliku konfiguracyjnego z serwera PKW. To samo z nazwiskami kandydatów i nazwiskami i funkcjami członków Komisji (9 członków, 1 Przewodniczący, 1 zastępca)
 * I.1 - Liczba równa (+/- 10%) liczbie z ostatniego meldunku wyborczego z danej Gminy. Błąd twardy.
 * I.2 - dostarczanych jest 80% z uprawnionych do głosowania.
 * I.3a - liczba mniejsza/równa wartości z poz. I.3.(mniejsza/równa ilości wydanych pełnomocnictw zgodnie z ostatnim meldunkiem wyborczym z gminy)
